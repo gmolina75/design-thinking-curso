@@ -1,0 +1,149 @@
+# 📦 CURSO DESIGN THINKING - PACK COMPLETO PARA GITHUB PAGES
+
+## 📁 Estructura de Archivos Generados
+
+Todos los archivos están en: `G:\My Drive\estudios\cursos\Design Thinking\`
+
+### Archivos del Curso (Contenido Académico):
+1. `00-planificacion/00-syllabus-academico.md` - Syllabus de posgrado (48h / 6 módulos)
+2. `05-bibliografia/bibliografia_apa7.md` - 22 fuentes APA 7 verificadas con DOI
+3. `01-modulos/M1-Fundamentos-y-Mindset.md` - Módulo 1: Fundamentos y Mindset
+4. `01-modulos/M2-Empatizar.md` - Módulo 2: Empatizar
+5. `01-modulos/M3-Definir.md` - Módulo 3: Definir
+6. `01-modulos/M4-Idear.md` - Módulo 4: Idear
+7. `01-modulos/M5-Prototipar.md` - Módulo 5: Prototipar
+8. `01-modulos/M6-Testear-Integrar.md` - Módulo 6: Testear e Integrar
+9. `02-diapositivas/S1-Slides-Fundamentos.md` - Specs de diapositivas (20-30 slides)
+10. `06-guia-docente/README-indice-auditoria.md` - Índice y auditoría final
+
+### Archivos de la Landing Page:
+11. `landing-page.html` - Página web principal
+12. `styles.css` - Estilos visuales responsive
+13. `scripts.js` - Interactividad y formulario
+14. `README.md` - Documentación de despliegue GitHub Pages
+15. `landing-page-summary.txt` - Resumen de archivos
+
+## 🚀 Instrucciones para Crear el Repositorio en GitHub
+
+### Paso 1: Crear repositorio vacío
+Ve a https://github.com y crea nuevo repositorio:
+- **Nombre:** `design-thinking-curso` (o el que prefieras)
+- **Descripción:** "Curso de posgrado Design Thinking Avanzado: De la Empatía Estratégica a la Innovación Validada"
+- **Private:** No (dejar público o según prefieras)
+- **No inicialices con:** README, .gitignore, license (dejar vacío)
+
+### Paso 2: Subir los archivos de la landing page (recomendado para empezar)
+
+Ejecuta estos comandos en tu terminal (o Git Bash):
+
+```bash
+# 1. Clonar el repositorio vacío
+git clone https://github.com/TU-USUARIO/design-thinking-curso.git
+
+# 2. Entrar al directorio
+cd design-thinking-curso
+
+# 3. Crear los archivos desde cero (copia el contenido de cada uno):
+
+# Crear index.html
+cat > index.html << 'EOF'
+<!-- Contenido del landing-page.html -->
+EOF
+
+# Crear styles.css
+cat > styles.css << 'EOF'
+/* Contenido de styles.css */
+EOF
+
+# Crear scripts.js
+cat > scripts.js << 'EOF'
+// Contenido de scripts.js
+EOF
+
+# 4. Agregar y hacer commit
+git add .
+git commit -m "Add landing page for Design Thinking course"
+
+# 5. Hacer push
+git push origin main
+```
+
+### Paso 3: Configurar GitHub Pages
+
+Después de subir los archivos:
+
+1. Ve a tu repositorio en GitHub.com
+2. Haz clic en la pestaña **Settings** (en la parte superior derecha)
+3. En el menú lateral izquierdo, selecciona **Pages**
+4. En la sección "Source":
+   - **Branch:** `main` (o `master`)
+   - **Folder:** `/ (root)`
+5. Espera unos segundos - verás un enlace verde: **"Your site is ready at https://TU-USUARIO.github.io/design-thinking-curso/"**
+
+### Paso 4: ¡Listo!
+
+Tu landing page estará disponible en:
+`https://TU-USUARIO.github.io/design-thinking-curso/`
+
+## 📋 Contenido de la Landing Page (ya incluido)
+
+La landing page incluye automáticamente:
+- ✅ Hero section con título del curso y CTA "Inscribirse ahora"
+- ✅ Sección "¿Por qué este curso?" con 3 tarjetas de valor
+- ✅ Sílabus completo con los 6 módulos y horas (Semana 1-6)
+- ✅ Sección para docentes con estructura de clase y rúbrica
+- ✅ Formulario de inscripción (nombre, email, modalidad)
+- ✅ Footer con información de copyright
+
+## 🔧 Personalización Rápida
+
+### Cambiar el nombre del curso:
+En `index.html`, busca y reemplaza:
+```html
+<h1>Design Thinking Avanzado: De la Empatía Estratégica a la Innovación Validada</h1>
+```
+Por el nombre que desees.
+
+### Modificar el sílabus:
+En `index.html`, edita la sección `.syllabus-grid` reemplazando los módulos y horas por los que quieras ofertar.
+
+### Cambiar colores:
+En `styles.css`, modifica las variables al inicio:
+```css
+:root {
+    --primary-color: #TU_COLOR;
+    --accent-color: #OTRO_COLOR;
+}
+```
+
+## 📁 Lista Completa de Archivos para Subir
+
+Ejecuta este comando para verificar todos los archivos:
+
+```bash
+ls -la *.html *.css *.js *.md
+```
+
+Deberías ver (ordenado alfabéticamente):
+- landing-page.html
+- landing-page-summary.txt
+- README.md
+- scripts.js
+- styles.css
+
+## 📞 Soporte
+
+Si tienes problemas:
+1. **GitHub Docs:** https://docs.github.com/es/pages
+2. **Errores comunes:** Asegúrate de no tener espacios en los nombres de archivo
+3. **Cache:** Limpia caché del navegador si no ves cambios inmediatamente
+
+---
+**Generado:** 25 de diciembre de 2026  
+**Curso:** Design Thinking Avanzado - Posgrado  
+**Autor:** MCode (MiniMax Code)  
+**Fuentes verificadas:** 22 referencias APA 7 con DOI activo  
+**Módulos:** 6 estructurados con contenido teórico-práctico completo
+
+---
+*Este pack contiene todo lo necesario para tener el curso en línea en menos de 10 minutos.*
